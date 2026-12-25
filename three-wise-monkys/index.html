@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<title>Three Wise Monkys</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A logic game. There is a bomb in the pad krapow, and your only witnesses are three monkeys who each refuse to use one sense.">
+<link rel="canonical" href="https://hardlygospel.github.io/three-wise-monkys/">
+<meta property="og:title" content="Three Wise Monkys">
+<meta property="og:description" content="There is a bomb in the pad krapow. Your witnesses are monkeys. One of them is lying.">
+<meta name="theme-color" content="#0d4a4b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🙈</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="bar" hidden>
+  <div class="clock"><span id="clock" role="timer" aria-label="Time">00:00</span></div>
+  <div id="strikes"></div>
+  <nav id="tabs" aria-label="Stages"></nav>
+  <div class="tools">
+    <button id="bManual" class="tool">Manual</button>
+    <button id="bNotes" class="tool" aria-expanded="false" aria-controls="notes">Notes</button>
+    <button id="bSound" class="tool" aria-pressed="true">Sound on</button>
+  </div>
+</header>
+<div id="notes" hidden><label for="pad">Your notes. Stage 5 needs answers from every earlier stage, but you can click back to look.</label><textarea id="pad" rows="4" spellcheck="false"></textarea></div>
+<main id="main"></main>
+<div id="heckle" role="status" aria-live="polite" hidden></div>
+<dialog id="manual" aria-labelledby="mTitle"></dialog>
+<noscript><p style="padding:2rem">This game needs JavaScript. Mai pen rai.</p></noscript>
+<script src="engine.js"></script>
+<script src="jokes.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
